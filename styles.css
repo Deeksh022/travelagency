@@ -60,7 +60,7 @@ h1{font-size:clamp(3rem,9vw,6.5rem);max-width:11ch}
 @media(max-width:600px){header .w{flex-wrap:wrap}.logo{width:76px}.name{font-size:1.4rem}}
 
 /* Faint background photo: images/background.jpg. Raise opacity to show more. */
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("background.jpeg") center/cover no-repeat;opacity:.14;pointer-events:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("Background.jpeg") center/cover no-repeat;opacity:.14;pointer-events:none}
 
 /* Interactive icons */
 .b{gap:8px;transition:transform .15s,filter .15s}
